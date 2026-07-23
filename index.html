@@ -1,0 +1,1252 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- ===== META TAGS BÁSICAS ===== -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- ===== SEO ===== -->
+  <title>Rodrigo Mendes | Personal Trainer de Alta Performance</title>
+  <meta name="description" content="Transforme seu corpo e vida com acompanhamento personalizado presencial e online. +500 alunos, 8 anos de experiência, 97% de satisfação." />
+  <meta name="keywords" content="personal trainer, emagrecimento, hipertrofia, treino online, consultoria fitness, musculação, saúde, performance" />
+  <meta name="author" content="Rodrigo Mendes Personal Trainer" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.rodrigomendespersonal.com.br/" />
+
+  <!-- ===== OPEN GRAPH ===== -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Rodrigo Mendes | Personal Trainer de Alta Performance" />
+  <meta property="og:description" content="Transforme seu corpo e vida com acompanhamento personalizado presencial e online." />
+  <meta property="og:image" content="assets/images/hero_trainer.png" />
+  <meta property="og:url" content="https://www.rodrigomendespersonal.com.br/" />
+  <meta property="og:locale" content="pt_BR" />
+  <meta property="og:site_name" content="Rodrigo Mendes Personal Trainer" />
+
+  <!-- ===== TWITTER CARD ===== -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Rodrigo Mendes | Personal Trainer de Alta Performance" />
+  <meta name="twitter:description" content="Transforme seu corpo e vida com acompanhamento personalizado." />
+  <meta name="twitter:image" content="assets/images/hero_trainer.png" />
+
+  <!-- ===== FAVICON ===== -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>⚡</text></svg>" />
+
+  <!-- ===== GOOGLE FONTS ===== -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Montserrat:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- ===== STYLESHEETS ===== -->
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+
+  <!-- ===== SCHEMA.ORG (JSON-LD) ===== -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Rodrigo Mendes",
+    "jobTitle": "Personal Trainer",
+    "description": "Personal Trainer de Alta Performance com 8 anos de experiência, especializado em emagrecimento, hipertrofia e performance atlética.",
+    "url": "https://www.rodrigomendespersonal.com.br",
+    "telephone": "+5511999999999",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "São Paulo",
+      "addressRegion": "SP",
+      "addressCountry": "BR"
+    },
+    "sameAs": [
+      "https://www.instagram.com/rodrigomendespersonal",
+      "https://www.youtube.com/rodrigomendespersonal"
+    ]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ===== LOADER ===== -->
+  <div id="loader" class="loader" aria-hidden="true" role="status">
+    <div class="loader__inner">
+      <div class="loader__logo">RM</div>
+      <div class="loader__bar">
+        <div class="loader__progress"></div>
+      </div>
+      <span class="loader__text">Carregando...</span>
+    </div>
+  </div>
+
+  <!-- ===== SCROLL PROGRESS ===== -->
+  <div id="scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- ===== CURSOR GLOW ===== -->
+  <div id="cursor-glow" class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- ===== NAVBAR ===== -->
+  <header id="navbar" class="navbar" role="banner">
+    <nav class="navbar__container" aria-label="Navegação principal">
+      <!-- Logo -->
+      <a href="#hero" class="navbar__logo" aria-label="Rodrigo Mendes Personal Trainer - Ir ao início">
+        <span class="navbar__logo-text">RM</span>
+        <span class="navbar__logo-tagline">Personal Trainer</span>
+      </a>
+
+      <!-- Menu Desktop -->
+      <ul class="navbar__menu" role="list">
+        <li><a href="#sobre" class="navbar__link" aria-label="Sobre Rodrigo Mendes">Sobre</a></li>
+        <li><a href="#beneficios" class="navbar__link" aria-label="Benefícios dos treinos">Benefícios</a></li>
+        <li><a href="#como-funciona" class="navbar__link" aria-label="Como funciona o processo">Como Funciona</a></li>
+        <li><a href="#resultados" class="navbar__link" aria-label="Resultados dos alunos">Resultados</a></li>
+        <li><a href="#depoimentos" class="navbar__link" aria-label="Depoimentos de alunos">Depoimentos</a></li>
+        <li><a href="#planos" class="navbar__link" aria-label="Planos e preços">Planos</a></li>
+        <li><a href="#faq" class="navbar__link" aria-label="Perguntas frequentes">FAQ</a></li>
+      </ul>
+
+      <!-- CTA + Hamburger -->
+      <div class="navbar__actions">
+        <a href="#contato" class="btn btn--primary btn--sm navbar__cta" id="navbar-cta" aria-label="Começar agora - Contato">
+          Começar Agora
+        </a>
+        <button id="hamburger" class="hamburger" aria-label="Abrir menu mobile" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+          <span class="hamburger__line"></span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="mobile-menu" aria-hidden="true" role="dialog" aria-label="Menu mobile">
+      <ul class="mobile-menu__list" role="list">
+        <li><a href="#sobre" class="mobile-menu__link">Sobre</a></li>
+        <li><a href="#beneficios" class="mobile-menu__link">Benefícios</a></li>
+        <li><a href="#como-funciona" class="mobile-menu__link">Como Funciona</a></li>
+        <li><a href="#resultados" class="mobile-menu__link">Resultados</a></li>
+        <li><a href="#depoimentos" class="mobile-menu__link">Depoimentos</a></li>
+        <li><a href="#planos" class="mobile-menu__link">Planos</a></li>
+        <li><a href="#faq" class="mobile-menu__link">FAQ</a></li>
+        <li><a href="#contato" class="mobile-menu__link mobile-menu__link--cta">Começar Agora</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <!-- ===== MAIN CONTENT ===== -->
+  <main id="main-content">
+
+    <!-- ========================================
+         SEÇÃO 1: HERO
+         ======================================== -->
+    <section id="hero" class="hero" aria-label="Seção principal">
+      <!-- Canvas de partículas -->
+      <canvas id="particles-canvas" class="hero__particles" aria-hidden="true"></canvas>
+
+      <!-- Background overlay -->
+      <div class="hero__bg" aria-hidden="true">
+        <img
+          src="assets/images/hero_trainer.png"
+          alt=""
+          class="hero__bg-img"
+          loading="eager"
+        />
+        <div class="hero__bg-overlay"></div>
+      </div>
+
+      <!-- Conteúdo do Hero -->
+      <div class="hero__content">
+        <div class="hero__badge reveal-up">
+          <span class="hero__badge-dot"></span>
+          <span>Consultoria Online &amp; Presencial</span>
+        </div>
+
+        <h1 class="hero__headline reveal-up" id="hero-headline">
+          Seu corpo.<br />
+          Sua <span class="text-gradient" id="typewriter-text"></span>
+        </h1>
+
+        <p class="hero__subheadline reveal-up">
+          Metodologia exclusiva de alta performance para quem busca resultados reais.<br />
+          Sem atalhos. Sem desculpas. Só transformação.
+        </p>
+
+        <div class="hero__actions reveal-up">
+          <a
+            href="#contato"
+            class="btn btn--primary btn--lg btn--ripple"
+            id="hero-cta-primary"
+            aria-label="Iniciar transformação - ir ao contato"
+          >
+            <span>Iniciar Transformação</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a
+            href="#como-funciona"
+            class="btn btn--outline btn--lg"
+            id="hero-cta-secondary"
+            aria-label="Como funciona o processo de treino"
+          >
+            Como Funciona
+          </a>
+        </div>
+
+        <!-- Métricas do Hero -->
+        <div class="hero__metrics reveal-up">
+          <div class="hero__metric">
+            <span class="hero__metric-value">+500</span>
+            <span class="hero__metric-label">Alunos Transformados</span>
+          </div>
+          <div class="hero__metric-divider" aria-hidden="true"></div>
+          <div class="hero__metric">
+            <span class="hero__metric-value">8+</span>
+            <span class="hero__metric-label">Anos de Experiência</span>
+          </div>
+          <div class="hero__metric-divider" aria-hidden="true"></div>
+          <div class="hero__metric">
+            <span class="hero__metric-value">97%</span>
+            <span class="hero__metric-label">Taxa de Satisfação</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Scroll Indicator -->
+      <a href="#estatisticas" class="hero__scroll-indicator" aria-label="Rolar para próxima seção">
+        <span class="hero__scroll-text">Descubra mais</span>
+        <div class="hero__scroll-icon" aria-hidden="true">
+          <div class="hero__scroll-arrow"></div>
+        </div>
+      </a>
+
+      <!-- Elementos decorativos flutuantes -->
+      <div class="hero__deco hero__deco--1" aria-hidden="true"></div>
+      <div class="hero__deco hero__deco--2" aria-hidden="true"></div>
+      <div class="hero__deco hero__deco--3" aria-hidden="true"></div>
+    </section>
+
+    <!-- ========================================
+         SEÇÃO 2: ESTATÍSTICAS
+         ======================================== -->
+    <section id="estatisticas" class="stats section" aria-label="Estatísticas e conquistas">
+      <div class="container">
+        <div class="stats__grid">
+
+          <article class="stats__card reveal-up" tabindex="0">
+            <div class="stats__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <span class="stats__number" data-target="500" data-prefix="+" aria-label="Mais de 500 alunos">0</span>
+            <span class="stats__label">Alunos Transformados</span>
+          </article>
+
+          <article class="stats__card reveal-up" tabindex="0">
+            <div class="stats__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+            <span class="stats__number" data-target="8" data-suffix="+" aria-label="Mais de 8 anos de experiência">0</span>
+            <span class="stats__label">Anos de Experiência</span>
+          </article>
+
+          <article class="stats__card reveal-up" tabindex="0">
+            <div class="stats__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+            </div>
+            <span class="stats__number" data-target="97" data-suffix="%" aria-label="97% de satisfação">0</span>
+            <span class="stats__label">Taxa de Satisfação</span>
+          </article>
+
+          <article class="stats__card reveal-up" tabindex="0">
+            <div class="stats__icon" aria-hidden="true">
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <span class="stats__number" data-target="100" data-suffix="%" aria-label="100% online disponível">0</span>
+            <span class="stats__label">Consultoria Online</span>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         SEÇÃO 3: SOBRE
+         ======================================== -->
+    <section id="sobre" class="about section" aria-label="Sobre Rodrigo Mendes">
+      <div class="container">
+        <div class="about__grid">
+
+          <!-- Imagem -->
+          <div class="about__image-wrapper reveal-left">
+            <div class="about__image-container">
+              <img
+                src="assets/images/trainer_portrait.png"
+                alt="Rodrigo Mendes, Personal Trainer de Alta Performance"
+                class="about__image"
+                loading="lazy"
+              />
+              <div class="about__image-badge" aria-label="CREF certificado">
+                <span class="about__badge-value">CREF</span>
+                <span class="about__badge-label">Certificado</span>
+              </div>
+            </div>
+            <div class="about__image-deco" aria-hidden="true"></div>
+          </div>
+
+          <!-- Conteúdo -->
+          <div class="about__content reveal-right">
+            <div class="section__tag">Sobre mim</div>
+            <h2 class="section__title">
+              Mais de <span class="text-gradient">8 anos</span> transformando vidas
+            </h2>
+            <p class="about__bio">
+              Sou Rodrigo Mendes, Personal Trainer certificado com especialização em fisiologia do exercício e nutrição esportiva. Minha jornada começou quando transformei meu próprio corpo e percebi o poder que o treinamento correto tem de mudar não só a aparência, mas a vida como um todo.
+            </p>
+            <p class="about__bio">
+              Desde então, venho aplicando uma metodologia exclusiva baseada em ciência, periodização inteligente e acompanhamento real, para que cada aluno atinja seu potencial máximo, com segurança e consistência.
+            </p>
+
+            <!-- Especializações -->
+            <div class="about__specialties">
+              <h3 class="about__specialties-title">Especializações</h3>
+              <div class="about__specialties-grid">
+                <div class="about__specialty">
+                  <span class="about__specialty-icon" aria-hidden="true">🎯</span>
+                  <span>Emagrecimento Funcional</span>
+                </div>
+                <div class="about__specialty">
+                  <span class="about__specialty-icon" aria-hidden="true">💪</span>
+                  <span>Hipertrofia Avançada</span>
+                </div>
+                <div class="about__specialty">
+                  <span class="about__specialty-icon" aria-hidden="true">⚡</span>
+                  <span>Performance Atlética</span>
+                </div>
+                <div class="about__specialty">
+                  <span class="about__specialty-icon" aria-hidden="true">🧠</span>
+                  <span>Fisiologia do Exercício</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Certificações -->
+            <div class="about__certs">
+              <div class="about__cert">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22FF88" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>CREF - Conselho Regional de Educação Física</span>
+              </div>
+              <div class="about__cert">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22FF88" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Especialização em Fisiologia do Exercício - USP</span>
+              </div>
+              <div class="about__cert">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22FF88" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Certificação Internacional em Nutrição Esportiva</span>
+              </div>
+              <div class="about__cert">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22FF88" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Pós-Graduação em Preparação Física Esportiva</span>
+              </div>
+            </div>
+
+            <a href="#contato" class="btn btn--primary btn--ripple" aria-label="Agendar consulta gratuita">
+              <span>Agendar Consulta Gratuita</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         SEÇÃO 4: BENEFÍCIOS
+         ======================================== -->
+    <section id="beneficios" class="benefits section" aria-label="Benefícios do treinamento">
+      <div class="container">
+        <div class="section__header">
+          <div class="section__tag reveal-up">O que você vai conquistar</div>
+          <h2 class="section__title reveal-up">
+            Cada treino é um passo<br />
+            em direção à sua <span class="text-gradient">melhor versão</span>
+          </h2>
+          <p class="section__subtitle reveal-up">
+            Metodologia científica aplicada a cada objetivo específico, com acompanhamento personalizado do início ao fim.
+          </p>
+        </div>
+
+        <div class="benefits__grid">
+
+          <article class="benefit-card reveal-up" tabindex="0" aria-label="Emagrecimento">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+            </div>
+            <h3 class="benefit-card__title">Emagrecimento</h3>
+            <p class="benefit-card__desc">Protocolo científico de queima de gordura com preservação máxima de massa muscular. Resultados visíveis em 30 dias.</p>
+            <div class="benefit-card__tag">Alta prioridade</div>
+          </article>
+
+          <article class="benefit-card reveal-up" tabindex="0" aria-label="Hipertrofia">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6.5 6.5h11M6.5 17.5h11M3 12h18M6 3l-3 3 3 3M18 3l3 3-3 3M6 21l-3-3 3-3M18 21l3-3-3-3"/></svg>
+            </div>
+            <h3 class="benefit-card__title">Hipertrofia</h3>
+            <p class="benefit-card__desc">Ganho de massa muscular com periodização avançada. Cada músculo trabalhado com técnica perfeita e sobrecarga progressiva.</p>
+            <div class="benefit-card__tag">Mais popular</div>
+          </article>
+
+          <article class="benefit-card reveal-up" tabindex="0" aria-label="Performance">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </div>
+            <h3 class="benefit-card__title">Performance</h3>
+            <p class="benefit-card__desc">Treinamento focado em força, velocidade e resistência para atletas e praticantes de esportes de alta intensidade.</p>
+            <div class="benefit-card__tag">Especialidade</div>
+          </article>
+
+          <article class="benefit-card reveal-up" tabindex="0" aria-label="Saúde">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+            </div>
+            <h3 class="benefit-card__title">Saúde</h3>
+            <p class="benefit-card__desc">Melhora da qualidade de vida, controle de doenças crônicas e longevidade. Treinos adaptados para cada condição de saúde.</p>
+            <div class="benefit-card__tag">Fundamental</div>
+          </article>
+
+          <article class="benefit-card reveal-up" tabindex="0" aria-label="Mobilidade">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 3"/></svg>
+            </div>
+            <h3 class="benefit-card__title">Mobilidade</h3>
+            <p class="benefit-card__desc">Trabalho completo de flexibilidade, mobilidade articular e prevenção de lesões. Corpo funcional e livre de dores.</p>
+            <div class="benefit-card__tag">Prevenção</div>
+          </article>
+
+          <article class="benefit-card reveal-up" tabindex="0" aria-label="Consultoria Online">
+            <div class="benefit-card__icon" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <h3 class="benefit-card__title">Consultoria Online</h3>
+            <p class="benefit-card__desc">Treinamento de qualidade sem fronteiras. Planilhas personalizadas, vídeos explicativos e acompanhamento em tempo real.</p>
+            <div class="benefit-card__tag">Sem fronteiras</div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         SEÇÃO 5: COMO FUNCIONA
+         ======================================== -->
+    <section id="como-funciona" class="how-it-works section" aria-label="Como funciona o processo de treino">
+      <div class="container">
+        <div class="section__header">
+          <div class="section__tag reveal-up">Processo</div>
+          <h2 class="section__title reveal-up">
+            Do primeiro contato ao<br />
+            <span class="text-gradient">resultado extraordinário</span>
+          </h2>
+          <p class="section__subtitle reveal-up">
+            Um processo estruturado e científico, pensado para maximizar seus resultados com segurança.
+          </p>
+        </div>
+
+        <div class="timeline">
+
+          <div class="timeline__item reveal-left" tabindex="0">
+            <div class="timeline__step" aria-hidden="true">01</div>
+            <div class="timeline__content">
+              <div class="timeline__icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+              </div>
+              <h3 class="timeline__title">Avaliação Completa</h3>
+              <p class="timeline__desc">Análise aprofundada da sua composição corporal, histórico de saúde, objetivos e disponibilidade. Aqui entendemos quem você é.</p>
+            </div>
+          </div>
+
+          <div class="timeline__item reveal-right" tabindex="0">
+            <div class="timeline__step" aria-hidden="true">02</div>
+            <div class="timeline__content">
+              <div class="timeline__icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/><line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/></svg>
+              </div>
+              <h3 class="timeline__title">Planejamento Estratégico</h3>
+              <p class="timeline__desc">Criação de um plano de treino 100% personalizado, com periodização científica e metas claras para cada fase do seu desenvolvimento.</p>
+            </div>
+          </div>
+
+          <div class="timeline__item reveal-left" tabindex="0">
+            <div class="timeline__step" aria-hidden="true">03</div>
+            <div class="timeline__content">
+              <div class="timeline__icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              </div>
+              <h3 class="timeline__title">Execução dos Treinos</h3>
+              <p class="timeline__desc">Acompanhamento presencial ou online com correção de postura, técnica e intensidade. Cada sessão é única e projetada para o seu máximo.</p>
+            </div>
+          </div>
+
+          <div class="timeline__item reveal-right" tabindex="0">
+            <div class="timeline__step" aria-hidden="true">04</div>
+            <div class="timeline__content">
+              <div class="timeline__icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
+              </div>
+              <h3 class="timeline__title">Monitoramento Contínuo</h3>
+              <p class="timeline__desc">Reavaliações periódicas, ajustes no plano e suporte direto via aplicativo. Estou com você em cada etapa da jornada.</p>
+            </div>
+          </div>
+
+          <div class="timeline__item reveal-left" tabindex="0">
+            <div class="timeline__step" aria-hidden="true">05</div>
+            <div class="timeline__content">
+              <div class="timeline__icon" aria-hidden="true">
+                <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+              </div>
+              <h3 class="timeline__title">Resultados Extraordinários</h3>
+              <p class="timeline__desc">Transformação real e duradoura. Não apenas físico, mas hábitos, disciplina e uma nova mentalidade de performance para a vida toda.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         SEÇÃO 6: ANTES E DEPOIS
+         ======================================== -->
+    <section id="resultados" class="results section" aria-label="Resultados e transformações dos alunos">
+      <div class="container">
+        <div class="section__header">
+          <div class="section__tag reveal-up">Transformações Reais</div>
+          <h2 class="section__title reveal-up">
+            Resultados que<br />
+            <span class="text-gradient">falam por si</span>
+          </h2>
+          <p class="section__subtitle reveal-up">
+            Histórias reais de alunos que decidiram mudar e transformaram sua vida com dedicação e método.
+          </p>
+        </div>
+
+        <!-- Slider de resultados -->
+        <div class="results__slider" role="region" aria-label="Galeria de transformações">
+          <div class="results__track" id="results-track">
+
+            <article class="result-card" tabindex="0" aria-label="Transformação de Marcela - Emagrecimento 18kg">
+              <div class="result-card__image">
+                <img src="assets/images/before_after_1.png" alt="Transformação de Marcela: antes com 18kg a mais, depois com corpo definido e saudável" loading="lazy" />
+                <div class="result-card__overlay">
+                  <div class="result-card__labels">
+                    <span class="result-label result-label--before">Antes</span>
+                    <span class="result-label result-label--after">Depois</span>
+                  </div>
+                </div>
+              </div>
+              <div class="result-card__info">
+                <h3 class="result-card__name">Marcela S.</h3>
+                <p class="result-card__goal">Emagrecimento · 18kg eliminados</p>
+                <p class="result-card__time">em 5 meses de treino</p>
+              </div>
+            </article>
+
+            <article class="result-card" tabindex="0" aria-label="Transformação de Rafael - Hipertrofia">
+              <div class="result-card__image">
+                <img src="assets/images/gym_training_1.png" alt="Rafael em intensa sessão de treino, resultado de 8 meses de hipertrofia" loading="lazy" />
+                <div class="result-card__overlay">
+                  <div class="result-card__labels">
+                    <span class="result-label result-label--before">Antes</span>
+                    <span class="result-label result-label--after">Depois</span>
+                  </div>
+                </div>
+              </div>
+              <div class="result-card__info">
+                <h3 class="result-card__name">Rafael M.</h3>
+                <p class="result-card__goal">Hipertrofia · +8kg de massa magra</p>
+                <p class="result-card__time">em 8 meses de treino</p>
+              </div>
+            </article>
+
+            <article class="result-card" tabindex="0" aria-label="Transformação de Carla - Saúde e bem-estar">
+              <div class="result-card__image">
+                <img src="assets/images/before_after_1.png" alt="Transformação de Carla: melhora na saúde e qualidade de vida" loading="lazy" />
+                <div class="result-card__overlay">
+                  <div class="result-card__labels">
+                    <span class="result-label result-label--before">Antes</span>
+                    <span class="result-label result-label--after">Depois</span>
+                  </div>
+                </div>
+              </div>
+              <div class="result-card__info">
+                <h3 class="result-card__name">Carla R.</h3>
+                <p class="result-card__goal">Saúde · Reverteu diabetes tipo 2</p>
+                <p class="result-card__time">em 12 meses de treino</p>
+              </div>
+            </article>
+
+          </div>
+
+          <!-- Controles do Slider -->
+          <div class="results__controls">
+            <button class="results__btn results__btn--prev" id="results-prev" aria-label="Resultado anterior">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+            </button>
+            <div class="results__dots" id="results-dots" role="tablist" aria-label="Selecionar transformação">
+              <button class="results__dot results__dot--active" role="tab" aria-selected="true" aria-label="Ver transformação 1"></button>
+              <button class="results__dot" role="tab" aria-selected="false" aria-label="Ver transformação 2"></button>
+              <button class="results__dot" role="tab" aria-selected="false" aria-label="Ver transformação 3"></button>
+            </div>
+            <button class="results__btn results__btn--next" id="results-next" aria-label="Próximo resultado">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         SEÇÃO 7: DEPOIMENTOS
+         ======================================== -->
+    <section id="depoimentos" class="testimonials section" aria-label="Depoimentos de alunos">
+      <div class="container">
+        <div class="section__header">
+          <div class="section__tag reveal-up">Depoimentos</div>
+          <h2 class="section__title reveal-up">
+            O que meus alunos<br />
+            <span class="text-gradient">dizem sobre mim</span>
+          </h2>
+        </div>
+
+        <div class="testimonials__grid">
+
+          <article class="testimonial-card reveal-up" tabindex="0">
+            <div class="testimonial-card__header">
+              <img
+                src="assets/images/testimonial_1.png"
+                alt="Foto de Ana Paula, aluna do Rodrigo Mendes"
+                class="testimonial-card__photo"
+                loading="lazy"
+              />
+              <div class="testimonial-card__info">
+                <h3 class="testimonial-card__name">Ana Paula</h3>
+                <span class="testimonial-card__role">Executiva · 32 anos</span>
+              </div>
+              <div class="testimonial-card__stars" aria-label="5 estrelas">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+            </div>
+            <blockquote class="testimonial-card__quote">
+              "O Rodrigo mudou completamente minha relação com o exercício. Em 4 meses emagreci 12kg sem passar fome, com treinos que eu genuinamente amava fazer. Ele é um profissional excepcional!"
+            </blockquote>
+            <div class="testimonial-card__result">
+              <span class="testimonial-card__result-icon">📉</span>
+              <span>-12kg em 4 meses</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card testimonial-card--featured reveal-up" tabindex="0">
+            <div class="testimonial-card__header">
+              <img
+                src="assets/images/testimonial_2.png"
+                alt="Foto de Carlos Eduardo, aluno do Rodrigo Mendes"
+                class="testimonial-card__photo"
+                loading="lazy"
+              />
+              <div class="testimonial-card__info">
+                <h3 class="testimonial-card__name">Carlos Eduardo</h3>
+                <span class="testimonial-card__role">Engenheiro · 38 anos</span>
+              </div>
+              <div class="testimonial-card__stars" aria-label="5 estrelas">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+            </div>
+            <blockquote class="testimonial-card__quote">
+              "Tentei vários personals antes do Rodrigo sem resultado. Ele entendeu exatamente o que eu precisava e criou um programa que se encaixou perfeitamente na minha rotina de executivo. Ganhei 10kg de músculo em 7 meses. Resultado REAL!"
+            </blockquote>
+            <div class="testimonial-card__result">
+              <span class="testimonial-card__result-icon">💪</span>
+              <span>+10kg de músculo em 7 meses</span>
+            </div>
+          </article>
+
+          <article class="testimonial-card reveal-up" tabindex="0">
+            <div class="testimonial-card__header">
+              <img
+                src="assets/images/testimonial_3.png"
+                alt="Foto de Fernanda Lima, aluna do Rodrigo Mendes"
+                class="testimonial-card__photo"
+                loading="lazy"
+              />
+              <div class="testimonial-card__info">
+                <h3 class="testimonial-card__name">Fernanda Lima</h3>
+                <span class="testimonial-card__role">Médica · 45 anos</span>
+              </div>
+              <div class="testimonial-card__stars" aria-label="5 estrelas">
+                <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
+              </div>
+            </div>
+            <blockquote class="testimonial-card__quote">
+              "Como médica, precisava de alguém que respeitasse minha saúde e minha correria. O Rodrigo entregou exatamente isso. Treinos inteligentes, acompanhamento online perfeito e minha qualidade de vida melhorou 100%."
+            </blockquote>
+            <div class="testimonial-card__result">
+              <span class="testimonial-card__result-icon">🏃</span>
+              <span>Saúde e qualidade de vida total</span>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         SEÇÃO 8: PLANOS
+         ======================================== -->
+    <section id="planos" class="plans section" aria-label="Planos de treinamento e preços">
+      <div class="container">
+        <div class="section__header">
+          <div class="section__tag reveal-up">Investimento</div>
+          <h2 class="section__title reveal-up">
+            Escolha o plano ideal<br />
+            para sua <span class="text-gradient">transformação</span>
+          </h2>
+          <p class="section__subtitle reveal-up">
+            Todos os planos incluem avaliação inicial gratuita e acompanhamento personalizado.
+          </p>
+        </div>
+
+        <div class="plans__grid">
+
+          <!-- Plano Starter -->
+          <article class="plan-card reveal-up" tabindex="0" aria-label="Plano Starter">
+            <div class="plan-card__header">
+              <span class="plan-card__name">Starter</span>
+              <div class="plan-card__price">
+                <span class="plan-card__currency">R$</span>
+                <span class="plan-card__value">299</span>
+                <span class="plan-card__period">/mês</span>
+              </div>
+              <p class="plan-card__desc">Ideal para quem está começando a jornada de transformação</p>
+            </div>
+            <ul class="plan-card__features" aria-label="Recursos do plano Starter">
+              <li class="plan-card__feature plan-card__feature--yes">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22FF88" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>4 treinos presenciais/mês</span>
+              </li>
+              <li class="plan-card__feature plan-card__feature--yes">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22FF88" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Planilha de treino personalizada</span>
+              </li>
+              <li class="plan-card__feature plan-card__feature--yes">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22FF88" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Avaliação física mensal</span>
+              </li>
+              <li class="plan-card__feature plan-card__feature--yes">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22FF88" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Suporte via WhatsApp</span>
+              </li>
+              <li class="plan-card__feature plan-card__feature--no">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#555" stroke-width="2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                <span>Consultoria nutricional</span>
+              </li>
+              <li class="plan-card__feature plan-card__feature--no">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#555" stroke-width="2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+                <span>Vídeos explicativos</span>
+              </li>
+            </ul>
+            <a href="#contato" class="btn btn--outline btn--full btn--ripple" aria-label="Contratar plano Starter">
+              Começar no Starter
+            </a>
+          </article>
+
+          <!-- Plano Performance (Destaque) -->
+          <article class="plan-card plan-card--featured reveal-up" tabindex="0" aria-label="Plano Performance - Mais popular">
+            <div class="plan-card__badge">Mais Popular</div>
+            <div class="plan-card__header">
+              <span class="plan-card__name">Performance</span>
+              <div class="plan-card__price">
+                <span class="plan-card__currency">R$</span>
+                <span class="plan-card__value">549</span>
+                <span class="plan-card__period">/mês</span>
+              </div>
+              <p class="plan-card__desc">O equilíbrio perfeito entre custo-benefício e resultado máximo</p>
+            </div>
+            <ul class="plan-card__features" aria-label="Recursos do plano Performance">
+              <li class="plan-card__feature plan-card__feature--yes">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22FF88" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>8 treinos presenciais/mês</span>
+              </li>
+              <li class="plan-card__feature plan-card__feature--yes">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22FF88" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Planilha 100% personalizada</span>
+              </li>
+              <li class="plan-card__feature plan-card__feature--yes">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22FF88" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Avaliação quinzenal</span>
+              </li>
+              <li class="plan-card__feature plan-card__feature--yes">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22FF88" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Suporte prioritário</span>
+              </li>
+              <li class="plan-card__feature plan-card__feature--yes">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22FF88" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Consultoria nutricional básica</span>
+              </li>
+              <li class="plan-card__feature plan-card__feature--yes">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22FF88" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Vídeos explicativos</span>
+              </li>
+            </ul>
+            <a href="#contato" class="btn btn--primary btn--full btn--ripple" aria-label="Contratar plano Performance">
+              Escolher Performance
+            </a>
+          </article>
+
+          <!-- Plano Elite -->
+          <article class="plan-card reveal-up" tabindex="0" aria-label="Plano Elite">
+            <div class="plan-card__header">
+              <span class="plan-card__name">Elite</span>
+              <div class="plan-card__price">
+                <span class="plan-card__currency">R$</span>
+                <span class="plan-card__value">899</span>
+                <span class="plan-card__period">/mês</span>
+              </div>
+              <p class="plan-card__desc">Experiência completa para quem exige o máximo em resultado e exclusividade</p>
+            </div>
+            <ul class="plan-card__features" aria-label="Recursos do plano Elite">
+              <li class="plan-card__feature plan-card__feature--yes">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22FF88" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Treinos ilimitados</span>
+              </li>
+              <li class="plan-card__feature plan-card__feature--yes">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22FF88" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Planilha com vídeos</span>
+              </li>
+              <li class="plan-card__feature plan-card__feature--yes">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22FF88" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Avaliação semanal</span>
+              </li>
+              <li class="plan-card__feature plan-card__feature--yes">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22FF88" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Suporte 24h direto</span>
+              </li>
+              <li class="plan-card__feature plan-card__feature--yes">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22FF88" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Consultoria nutricional completa</span>
+              </li>
+              <li class="plan-card__feature plan-card__feature--yes">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22FF88" stroke-width="2.5" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span>Relatório mensal detalhado</span>
+              </li>
+            </ul>
+            <a href="#contato" class="btn btn--outline btn--full btn--ripple" aria-label="Contratar plano Elite">
+              Escolher Elite
+            </a>
+          </article>
+
+        </div>
+
+        <!-- Calculadora de IMC -->
+        <div class="imc-calculator reveal-up" aria-label="Calculadora de IMC">
+          <div class="imc-calculator__header">
+            <div class="imc-calculator__icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            </div>
+            <div>
+              <h3 class="imc-calculator__title">Calculadora de IMC</h3>
+              <p class="imc-calculator__subtitle">Descubra seu índice de massa corporal gratuitamente</p>
+            </div>
+          </div>
+          <form class="imc-calculator__form" id="imc-form" novalidate aria-label="Formulário calculadora de IMC">
+            <div class="imc-calculator__inputs">
+              <div class="form-group">
+                <label for="imc-weight" class="form-label">Peso (kg)</label>
+                <input
+                  type="number"
+                  id="imc-weight"
+                  name="weight"
+                  class="form-input"
+                  placeholder="70"
+                  min="30"
+                  max="300"
+                  step="0.1"
+                  required
+                  aria-required="true"
+                  aria-describedby="imc-weight-error"
+                />
+                <span class="form-error" id="imc-weight-error" role="alert"></span>
+              </div>
+              <div class="form-group">
+                <label for="imc-height" class="form-label">Altura (cm)</label>
+                <input
+                  type="number"
+                  id="imc-height"
+                  name="height"
+                  class="form-input"
+                  placeholder="175"
+                  min="100"
+                  max="250"
+                  required
+                  aria-required="true"
+                  aria-describedby="imc-height-error"
+                />
+                <span class="form-error" id="imc-height-error" role="alert"></span>
+              </div>
+              <button type="submit" class="btn btn--primary btn--ripple" id="imc-submit" aria-label="Calcular IMC">
+                Calcular
+              </button>
+            </div>
+            <div class="imc-result" id="imc-result" aria-live="polite" hidden>
+              <div class="imc-result__value" id="imc-value"></div>
+              <div class="imc-result__category" id="imc-category"></div>
+              <div class="imc-result__bar">
+                <div class="imc-result__bar-fill" id="imc-bar-fill"></div>
+              </div>
+              <p class="imc-result__advice" id="imc-advice"></p>
+            </div>
+          </form>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ========================================
+         SEÇÃO 9: FAQ
+         ======================================== -->
+    <section id="faq" class="faq section" aria-label="Perguntas frequentes">
+      <div class="container">
+        <div class="section__header">
+          <div class="section__tag reveal-up">FAQ</div>
+          <h2 class="section__title reveal-up">
+            Dúvidas <span class="text-gradient">frequentes</span>
+          </h2>
+          <p class="section__subtitle reveal-up">
+            Respondemos as principais perguntas para que você tome a melhor decisão.
+          </p>
+        </div>
+
+        <div class="faq__list reveal-up" role="list">
+
+          <div class="faq__item" role="listitem">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq-answer-1" id="faq-btn-1">
+              <span>Preciso ter experiência com academia para começar?</span>
+              <svg class="faq__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq__answer" id="faq-answer-1" role="region" aria-labelledby="faq-btn-1" hidden>
+              <p>Absolutamente não! Atendo desde iniciantes completos até atletas experientes. O programa é sempre adaptado ao seu nível atual, objetivos e condição física. Começamos do zero com total segurança.</p>
+            </div>
+          </div>
+
+          <div class="faq__item" role="listitem">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq-answer-2" id="faq-btn-2">
+              <span>Como funciona o acompanhamento online?</span>
+              <svg class="faq__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq__answer" id="faq-answer-2" role="region" aria-labelledby="faq-btn-2" hidden>
+              <p>O acompanhamento online é feito via aplicativo exclusivo + WhatsApp. Você recebe planilhas de treino detalhadas com vídeos explicativos, acompanhamento de métricas, feedback das execuções por vídeo e suporte diário para dúvidas.</p>
+            </div>
+          </div>
+
+          <div class="faq__item" role="listitem">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq-answer-3" id="faq-btn-3">
+              <span>Em quanto tempo verei resultados visíveis?</span>
+              <svg class="faq__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq__answer" id="faq-answer-3" role="region" aria-labelledby="faq-btn-3" hidden>
+              <p>Com consistência e dedicação, os primeiros resultados visíveis surgem entre 3 e 6 semanas. Transformações significativas acontecem entre 3 e 6 meses. Os resultados dependem do objetivo, mas com minha metodologia, você verá progresso mês a mês.</p>
+            </div>
+          </div>
+
+          <div class="faq__item" role="listitem">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq-answer-4" id="faq-btn-4">
+              <span>Você fornece orientação nutricional?</span>
+              <svg class="faq__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq__answer" id="faq-answer-4" role="region" aria-labelledby="faq-btn-4" hidden>
+              <p>Sim! Nos planos Performance e Elite ofereço orientação nutricional esportiva baseada em evidências científicas. Para prescrição dietética completa, trabalho em parceria com nutricionistas especializados para oferecer o pacote completo.</p>
+            </div>
+          </div>
+
+          <div class="faq__item" role="listitem">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq-answer-5" id="faq-btn-5">
+              <span>Posso cancelar o plano a qualquer momento?</span>
+              <svg class="faq__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq__answer" id="faq-answer-5" role="region" aria-labelledby="faq-btn-5" hidden>
+              <p>Sim, os planos são mensais e sem fidelidade. Porém, os melhores resultados vêm com consistência ao longo do tempo. Recomendo pelo menos 3 meses para uma transformação significativa e duradoura.</p>
+            </div>
+          </div>
+
+          <div class="faq__item" role="listitem">
+            <button class="faq__question" aria-expanded="false" aria-controls="faq-answer-6" id="faq-btn-6">
+              <span>Os treinos são adaptados para lesões?</span>
+              <svg class="faq__icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+            </button>
+            <div class="faq__answer" id="faq-answer-6" role="region" aria-labelledby="faq-btn-6" hidden>
+              <p>Absolutamente! Tenho formação em prevenção e reabilitação de lesões. Os treinos são 100% adaptados para qualquer condição física, respeitando seus limites e trabalhando para superá-los com segurança.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================
+         SEÇÃO 10: CTA FINAL
+         ======================================== -->
+    <section id="contato" class="cta-final section" aria-label="Contato e início da transformação">
+      <div class="container">
+        <div class="cta-final__wrapper">
+          <div class="cta-final__content reveal-up">
+            <div class="section__tag">Sua hora chegou</div>
+            <h2 class="cta-final__title">
+              Pronto para a sua<br />
+              maior <span class="text-gradient">transformação</span>?
+            </h2>
+            <p class="cta-final__subtitle">
+              Não deixe para amanhã o que pode mudar sua vida hoje. Agende sua avaliação gratuita e dê o primeiro passo.
+            </p>
+
+            <div class="cta-final__actions">
+              <a
+                href="https://wa.me/5511999999999?text=Ol%C3%A1%20Rodrigo%2C%20quero%20agendar%20minha%20avalia%C3%A7%C3%A3o%20gratuita!"
+                class="btn btn--whatsapp btn--lg btn--ripple"
+                id="whatsapp-cta"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Entrar em contato via WhatsApp"
+              >
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                <span>Falar no WhatsApp</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Formulário de Contato -->
+          <div class="contact-form reveal-right">
+            <h3 class="contact-form__title">Agendar Avaliação Gratuita</h3>
+            <form id="contact-form" class="contact-form__form" novalidate aria-label="Formulário de contato">
+              <div class="form-group">
+                <label for="contact-name" class="form-label">Nome completo *</label>
+                <input
+                  type="text"
+                  id="contact-name"
+                  name="name"
+                  class="form-input"
+                  placeholder="Seu nome"
+                  required
+                  aria-required="true"
+                  aria-describedby="contact-name-error"
+                  autocomplete="name"
+                />
+                <span class="form-error" id="contact-name-error" role="alert"></span>
+              </div>
+              <div class="form-group">
+                <label for="contact-email" class="form-label">E-mail *</label>
+                <input
+                  type="email"
+                  id="contact-email"
+                  name="email"
+                  class="form-input"
+                  placeholder="seu@email.com"
+                  required
+                  aria-required="true"
+                  aria-describedby="contact-email-error"
+                  autocomplete="email"
+                />
+                <span class="form-error" id="contact-email-error" role="alert"></span>
+              </div>
+              <div class="form-group">
+                <label for="contact-phone" class="form-label">WhatsApp *</label>
+                <input
+                  type="tel"
+                  id="contact-phone"
+                  name="phone"
+                  class="form-input"
+                  placeholder="(11) 99999-9999"
+                  required
+                  aria-required="true"
+                  aria-describedby="contact-phone-error"
+                  autocomplete="tel"
+                />
+                <span class="form-error" id="contact-phone-error" role="alert"></span>
+              </div>
+              <div class="form-group">
+                <label for="contact-goal" class="form-label">Seu objetivo principal</label>
+                <select
+                  id="contact-goal"
+                  name="goal"
+                  class="form-input form-select"
+                  aria-label="Selecione seu objetivo principal"
+                >
+                  <option value="">Selecione seu objetivo</option>
+                  <option value="emagrecimento">Emagrecimento</option>
+                  <option value="hipertrofia">Hipertrofia</option>
+                  <option value="performance">Performance</option>
+                  <option value="saude">Saúde e Bem-estar</option>
+                  <option value="mobilidade">Mobilidade</option>
+                  <option value="online">Consultoria Online</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="contact-message" class="form-label">Mensagem (opcional)</label>
+                <textarea
+                  id="contact-message"
+                  name="message"
+                  class="form-input form-textarea"
+                  placeholder="Conte mais sobre você e seus objetivos..."
+                  rows="3"
+                  aria-label="Mensagem opcional"
+                ></textarea>
+              </div>
+              <button type="submit" class="btn btn--primary btn--full btn--ripple" id="contact-submit" aria-label="Enviar formulário de contato">
+                <span>Agendar Avaliação Gratuita</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================
+       FOOTER
+       ======================================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__grid">
+
+        <!-- Brand -->
+        <div class="footer__brand">
+          <a href="#hero" class="footer__logo" aria-label="Rodrigo Mendes Personal Trainer - Ir ao início">
+            <span class="footer__logo-text">RM</span>
+            <span class="footer__logo-tagline">Personal Trainer</span>
+          </a>
+          <p class="footer__brand-desc">
+            Transformando corpos e vidas com ciência, dedicação e método há mais de 8 anos.
+          </p>
+          <!-- Redes Sociais -->
+          <div class="footer__social" aria-label="Redes sociais">
+            <a href="https://www.instagram.com/" class="footer__social-link" target="_blank" rel="noopener noreferrer" aria-label="Instagram de Rodrigo Mendes">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://www.youtube.com/" class="footer__social-link" target="_blank" rel="noopener noreferrer" aria-label="YouTube de Rodrigo Mendes">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.54C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.96A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+            </a>
+            <a href="https://wa.me/5511999999999" class="footer__social-link" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp de Rodrigo Mendes">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Links Rápidos -->
+        <nav class="footer__nav" aria-label="Links rápidos do footer">
+          <h4 class="footer__nav-title">Links Rápidos</h4>
+          <ul class="footer__nav-list" role="list">
+            <li><a href="#sobre" class="footer__nav-link">Sobre</a></li>
+            <li><a href="#beneficios" class="footer__nav-link">Benefícios</a></li>
+            <li><a href="#como-funciona" class="footer__nav-link">Como Funciona</a></li>
+            <li><a href="#resultados" class="footer__nav-link">Resultados</a></li>
+            <li><a href="#depoimentos" class="footer__nav-link">Depoimentos</a></li>
+            <li><a href="#planos" class="footer__nav-link">Planos</a></li>
+            <li><a href="#faq" class="footer__nav-link">FAQ</a></li>
+          </ul>
+        </nav>
+
+        <!-- Contato -->
+        <div class="footer__contact">
+          <h4 class="footer__nav-title">Contato</h4>
+          <address class="footer__address">
+            <p class="footer__contact-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22FF88" stroke-width="1.5" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>São Paulo, SP - Brasil</span>
+            </p>
+            <p class="footer__contact-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22FF88" stroke-width="1.5" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              <a href="https://wa.me/5511999999999" class="footer__contact-link" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp: (11) 99999-9999">(11) 99999-9999</a>
+            </p>
+            <p class="footer__contact-item">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#22FF88" stroke-width="1.5" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <a href="mailto:contato@rodrigomendespersonal.com.br" class="footer__contact-link" aria-label="E-mail: contato@rodrigomendespersonal.com.br">contato@rodrigomendes.com.br</a>
+            </p>
+          </address>
+        </div>
+
+        <!-- Horários -->
+        <div class="footer__hours">
+          <h4 class="footer__nav-title">Horários</h4>
+          <div class="footer__hours-list">
+            <div class="footer__hours-item">
+              <span>Segunda a Sexta</span>
+              <span class="footer__hours-time">06:00 – 21:00</span>
+            </div>
+            <div class="footer__hours-item">
+              <span>Sábado</span>
+              <span class="footer__hours-time">07:00 – 14:00</span>
+            </div>
+            <div class="footer__hours-item">
+              <span>Domingo</span>
+              <span class="footer__hours-time">Fechado</span>
+            </div>
+          </div>
+          <div class="footer__status" aria-label="Status: Aceitando novos alunos">
+            <span class="footer__status-dot"></span>
+            <span>Aceitando novos alunos</span>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="footer__bottom">
+        <p class="footer__copyright">
+          © <span id="footer-year"></span> Rodrigo Mendes Personal Trainer. Todos os direitos reservados.
+        </p>
+        <p class="footer__credits">
+          CREF: 000000-G/SP · Desenvolvido com excelência
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===== BOTÃO VOLTAR AO TOPO ===== -->
+  <button
+    id="back-to-top"
+    class="back-to-top"
+    aria-label="Voltar ao topo da página"
+    title="Voltar ao topo"
+    hidden
+  >
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- ===== WHATSAPP FLUTUANTE ===== -->
+  <a
+    href="https://wa.me/5511999999999?text=Ol%C3%A1%20Rodrigo%2C%20quero%20saber%20mais%20sobre%20seus%20servi%C3%A7os!"
+    class="whatsapp-float"
+    id="whatsapp-float"
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Falar com Rodrigo Mendes no WhatsApp"
+    title="Falar no WhatsApp"
+  >
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span class="whatsapp-float__tooltip">Falar no WhatsApp</span>
+  </a>
+
+  <!-- ===== TOAST NOTIFICATIONS ===== -->
+  <div id="toast-container" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- ===== MODAL ===== -->
+  <div id="modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" aria-hidden="true" hidden>
+    <div class="modal__overlay" id="modal-overlay"></div>
+    <div class="modal__content">
+      <button class="modal__close" id="modal-close" aria-label="Fechar modal">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <div class="modal__body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- ===== SCRIPTS ===== -->
+  <script src="js/effects.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/script.js" defer></script>
+
+</body>
+</html>

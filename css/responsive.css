@@ -1,0 +1,585 @@
+/* ============================================================
+   RESPONSIVE.CSS – Media Queries
+   Personal Trainer Landing Page
+   ============================================================ */
+
+/* ============================================================
+   CONTAINER FLUID
+   ============================================================ */
+@media (max-width: 1440px) {
+  :root {
+    --container-max: 1200px;
+  }
+}
+
+@media (max-width: 1280px) {
+  :root {
+    --container-max: 1100px;
+  }
+}
+
+/* ============================================================
+   LARGE DESKTOP (≤ 1280px)
+   ============================================================ */
+@media (max-width: 1280px) {
+  .stats__grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-3);
+  }
+
+  .about__grid {
+    gap: var(--space-12);
+  }
+
+  .testimonials__grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-5);
+  }
+
+  .plans__grid {
+    gap: var(--space-5);
+  }
+
+  .footer__grid {
+    grid-template-columns: 1.2fr 1fr 1fr 1fr;
+    gap: var(--space-8);
+  }
+}
+
+/* ============================================================
+   DESKTOP (≤ 1024px)
+   ============================================================ */
+@media (max-width: 1024px) {
+  :root {
+    --section-padding: clamp(3rem, 8vw, 6rem);
+  }
+
+  /* Navbar */
+  .navbar__menu {
+    gap: var(--space-4);
+  }
+
+  .navbar__link {
+    font-size: 0.8rem;
+  }
+
+  /* Hero */
+  .hero__metrics {
+    gap: var(--space-6);
+  }
+
+  /* Stats */
+  .stats__grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--space-4);
+  }
+
+  /* About */
+  .about__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-10);
+    max-width: 700px;
+    margin-inline: auto;
+  }
+
+  .about__image-badge {
+    right: var(--space-4);
+  }
+
+  /* Benefits */
+  .benefits__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Timeline – no tablet vira 2 colunas simples */
+  .timeline::before {
+    display: none;
+  }
+
+  .timeline__item {
+    grid-template-columns: 80px 1fr;
+    gap: var(--space-5);
+  }
+
+  /* Reset dos grid-column explícitos do desktop */
+  .timeline__item:nth-child(odd) .timeline__step,
+  .timeline__item:nth-child(even) .timeline__step {
+    grid-column: 1;
+    grid-row: 1;
+  }
+  .timeline__item:nth-child(odd) .timeline__content,
+  .timeline__item:nth-child(even) .timeline__content {
+    grid-column: 2;
+    grid-row: 1;
+  }
+
+  /* Results */
+  .results__track {
+    flex-wrap: nowrap;
+  }
+
+  .result-card {
+    flex: 0 0 calc(50% - var(--space-3));
+  }
+
+  /* Testimonials */
+  .testimonials__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .testimonial-card--featured {
+    grid-column: span 2;
+  }
+
+  /* Plans */
+  .plans__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .plan-card--featured {
+    transform: scale(1.03);
+  }
+
+  /* CTA Final */
+  .cta-final__wrapper {
+    grid-template-columns: 1fr;
+    gap: var(--space-12);
+  }
+
+  .cta-final__content {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .cta-final__content .section__title {
+    text-align: center;
+  }
+
+  .cta-final__subtitle {
+    text-align: center;
+  }
+
+  .cta-final__actions {
+    justify-content: center;
+  }
+
+  /* Footer */
+  .footer__grid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-10);
+  }
+
+  /* IMC Calculator */
+  .imc-calculator__inputs {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .imc-calculator__inputs .btn {
+    grid-column: span 2;
+    width: 100%;
+  }
+}
+
+/* ============================================================
+   TABLET (≤ 768px)
+   ============================================================ */
+@media (max-width: 768px) {
+  :root {
+    --section-padding: clamp(3rem, 6vw, 5rem);
+    --navbar-height: 70px;
+  }
+
+  /* Navbar – show hamburger */
+  .navbar__menu {
+    display: none;
+  }
+
+  .navbar__cta {
+    display: none;
+  }
+
+  .hamburger {
+    display: flex;
+  }
+
+  .navbar__container {
+    gap: auto;
+  }
+
+  /* Hero */
+  .hero__headline {
+    font-size: clamp(var(--fs-3xl), 8vw, var(--fs-5xl));
+    max-width: 100%;
+  }
+
+  .hero__subheadline {
+    font-size: var(--fs-base);
+  }
+
+  .hero__actions {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .hero__actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .hero__metrics {
+    gap: var(--space-5);
+  }
+
+  .hero__metric-value {
+    font-size: var(--fs-xl);
+  }
+
+  /* Stats */
+  .stats__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* Benefits */
+  .benefits__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-5);
+  }
+
+  /* About specialties */
+  .about__specialties-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Results */
+  .result-card {
+    flex: 0 0 calc(80vw - var(--space-8));
+  }
+
+  /* Testimonials */
+  .testimonials__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .testimonial-card--featured {
+    grid-column: auto;
+  }
+
+  /* Plans */
+  .plans__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+    max-width: 420px;
+    margin-inline: auto;
+  }
+
+  .plan-card--featured {
+    transform: none;
+    order: -1;
+  }
+
+  /* IMC Calculator */
+  .imc-calculator {
+    padding: var(--space-6);
+  }
+
+  .imc-calculator__inputs {
+    grid-template-columns: 1fr;
+  }
+
+  .imc-calculator__inputs .btn {
+    grid-column: auto;
+    width: 100%;
+  }
+
+  /* CTA Final */
+  .cta-final__wrapper {
+    gap: var(--space-10);
+  }
+
+  .contact-form {
+    padding: var(--space-6);
+  }
+
+  /* Footer */
+  .footer__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-8);
+  }
+
+  .footer__bottom {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: var(--space-2);
+  }
+
+  /* Toast */
+  .toast-container {
+    right: var(--space-4);
+    left: var(--space-4);
+    max-width: 100%;
+  }
+
+  /* Back to top */
+  .back-to-top {
+    right: var(--space-4);
+    bottom: calc(5rem + var(--space-4));
+  }
+
+  /* WhatsApp float */
+  .whatsapp-float {
+    right: var(--space-4);
+    bottom: var(--space-4);
+  }
+}
+
+/* ============================================================
+   MOBILE LARGE (≤ 425px)
+   ============================================================ */
+@media (max-width: 425px) {
+  :root {
+    --container-padding: 1rem;
+  }
+
+  /* Section */
+  .section__title {
+    font-size: clamp(var(--fs-2xl), 7vw, var(--fs-3xl));
+  }
+
+  /* Hero */
+  .hero__headline {
+    font-size: clamp(var(--fs-2xl), 9vw, var(--fs-4xl));
+  }
+
+  .hero__badge {
+    font-size: 0.65rem;
+  }
+
+  .hero__metrics {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--space-4);
+  }
+
+  .hero__metric-divider {
+    display: none;
+  }
+
+  /* Stats */
+  .stats__grid {
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-3);
+  }
+
+  .stats__card {
+    padding: var(--space-5) var(--space-4);
+  }
+
+  .stats__number {
+    font-size: var(--fs-2xl);
+  }
+
+  /* Timeline mobile */
+  .timeline__item {
+    grid-template-columns: 56px 1fr;
+    gap: var(--space-4);
+  }
+
+  .timeline__step {
+    font-size: var(--fs-xl);
+    width: 56px;
+    height: 56px;
+  }
+
+  .timeline__step::before {
+    width: 46px;
+    height: 46px;
+  }
+
+  /* Result cards */
+  .result-card {
+    flex: 0 0 calc(90vw - var(--space-8));
+  }
+
+  /* Plans */
+  .plan-card {
+    padding: var(--space-6);
+  }
+
+  /* About */
+  .about__image {
+    height: 350px;
+  }
+
+  /* Contact form */
+  .cta-final__title {
+    font-size: var(--fs-2xl);
+  }
+
+  /* Navbar logo */
+  .navbar__logo-tagline {
+    display: none;
+  }
+}
+
+/* ============================================================
+   MOBILE (≤ 375px)
+   ============================================================ */
+@media (max-width: 375px) {
+  /* Hero */
+  .hero__actions .btn {
+    font-size: var(--fs-sm);
+    height: 48px;
+  }
+
+  /* Stats */
+  .stats__label {
+    font-size: 0.7rem;
+  }
+
+  /* Testimonials */
+  .testimonial-card__header {
+    flex-wrap: wrap;
+  }
+
+  .testimonial-card__stars {
+    width: 100%;
+  }
+
+  /* FAQ */
+  .faq__question {
+    font-size: var(--fs-sm);
+    padding: var(--space-5) var(--space-5);
+  }
+
+  .faq__answer {
+    padding: 0 var(--space-5) var(--space-5);
+  }
+}
+
+/* ============================================================
+   MOBILE SMALL (≤ 320px)
+   ============================================================ */
+@media (max-width: 320px) {
+  :root {
+    --container-padding: 0.75rem;
+  }
+
+  .section__title {
+    font-size: var(--fs-xl);
+  }
+
+  .hero__headline {
+    font-size: var(--fs-2xl);
+  }
+
+  .btn--lg {
+    height: 48px;
+    font-size: var(--fs-sm);
+    padding: var(--space-3) var(--space-5);
+  }
+
+  .stats__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .benefit-card {
+    padding: var(--space-6);
+  }
+}
+
+/* ============================================================
+   ULTRAWIDE (≥ 1920px)
+   ============================================================ */
+@media (min-width: 1920px) {
+  :root {
+    --container-max: 1600px;
+    --fs-7xl: 7rem;
+  }
+
+  .hero__headline {
+    font-size: clamp(var(--fs-5xl), 5.5vw, 7rem);
+  }
+
+  .stats__grid {
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--space-8);
+  }
+
+  .testimonials__grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ============================================================
+   PRINT
+   ============================================================ */
+@media print {
+  .navbar,
+  .loader,
+  .scroll-progress,
+  .cursor-glow,
+  .whatsapp-float,
+  .back-to-top,
+  .toast-container,
+  .modal {
+    display: none !important;
+  }
+
+  body {
+    background: white;
+    color: black;
+  }
+
+  * {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* ============================================================
+   REDUCED MOTION
+   ============================================================ */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .reveal-up,
+  .reveal-left,
+  .reveal-right,
+  .reveal-zoom,
+  .reveal-fade {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* ============================================================
+   HIGH CONTRAST
+   ============================================================ */
+@media (prefers-contrast: high) {
+  :root {
+    --color-border: rgba(255,255,255,0.3);
+    --color-gray:   #E0E0E0;
+    --color-gray-dark: #B0B0B0;
+  }
+}
+
+/* ============================================================
+   DARK MODE (already dark by default, keeping structure)
+   ============================================================ */
+@media (prefers-color-scheme: light) {
+  /* Site is premium dark by design – we keep dark even on light mode */
+}
